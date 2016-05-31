@@ -8,13 +8,13 @@ Generate Canvas course using OpenDSA-LTI web interface.
     - `vagrant ssh`
     - `cd /vagrant/OpenDSA-LTI`
     - `rake jobs:work`
-4. Login to the application with admin account (admin@codeworkout.org, pass: adminadmin).
+4. Login to the application with admin account (admin@codeworkout.org, pass: 'adminadmin').
 5. Click `Upload Books` in the navigation bar, then select [test_CS3.json](https://github.com/OpenDSA/OpenDSA-LTI/blob/RailsConfigIntg/test_CS3.json) file under OpenDSA-LTI folder and hit `Submit File`.
 6. Go to https://canvas.instructure.com/ and create a course and give it `OpenDSA-LTI` name. Copy the course ID from the URL, you will use it later.
 7. Go to admin area, select `Course Offerings` under `University-oriented` menu. There are six course offerings in three semesters, Spring-2016 (1/1-5/31), Summer-I (6/1-7/15), and Summer-II (7/16-8/15). Select the correct course offering based on your current time and link it to Canvas instance. Also modify `LMS COURSE CODE` to be 'OpenDSA-LTI' and `LMS COURSE NUM` to the course ID you copied in point #6.
 8. Under `ODSA Books` menu select `Inst Book` to link the book you have just uploaded to the course offering.
 9. Under `LMS config` menu go to `Lms Access` to give instructor `Ima Teacher` access to the Canvas instance.
-10. Log out and log in again using instructor account (example-1@railstutorial.org, pass: hokiehokie this is `Ima Teacher` account) and update the access token through `LMS Access` view. First click on the instructor email address in the navigation bar, then hit `Update Access Token`. If you don't have Canvas access token follow the instructions [here](https://guides.instructure.com/m/4214/l/40399-how-do-i-obtain-an-api-access-token-for-an-account).
+10. Log out and log in again using instructor account (example-1@railstutorial.org, pass: 'hokiehokie'. This is `Ima Teacher` account) and update the access token through `LMS Access` view. First click on the instructor email address in the navigation bar, then hit `Update Access Token`. If you don't have Canvas access token follow the instructions [here](https://guides.instructure.com/m/4214/l/40399-how-do-i-obtain-an-api-access-token-for-an-account).
 11. From the application main page click `Course` button and navigate to the course offering view and compile the book.
 12. At this point the book is generated in Canvas and linked to a compiled book on the server file system.
 Since we don't have the book compilation step automated yet, you should compile the book manually.
