@@ -15,8 +15,8 @@ Generate Canvas course using OpenDSA-LTI web interface.
 8. Under `ODSA Books` menu select `Inst Book` to link the book you have just uploaded to the course offering.
 9. Under `LMS config` menu go to `Lms Access` to give instructor `Ima Teacher` access to the Canvas instance.
 10. Log out and log in again using instructor account (example-1@railstutorial.org, pass: 'hokiehokie'. This is `Ima Teacher` account) and update the access token through `LMS Access` view. First click on the instructor email address in the navigation bar, then hit `Update Access Token`. If you don't have Canvas access token follow the instructions [here](https://guides.instructure.com/m/4214/l/40399-how-do-i-obtain-an-api-access-token-for-an-account).
-11. From the application main page click `Course` button and navigate to the course offering view and compile the book.
-12. At this point the book is generated in Canvas and linked to a compiled book on the server file system.
+11. From the application main page click `Course` button and navigate to the course offering view. Under OpenDSA tab you will find the book linked to that offering. You can click `Configure Book` button to go to book configuration view which will allow instructor to add/remove books modules and chapters. It also allows Instructor to define exercises points and due dates. `Compile Book` button should generate the book html files on the server file system and generate course on the linked Canvas instance as well. Click `Compile Book` button and you should see the progress bar moving forward while the course is being generated in Canvas.
+12. At this point the book is generated in Canvas and linked to a compiled book on the server file system. But
 Since we don't have the book compilation step automated yet, you should compile the book manually.
 I've updated the `Makefile` for CS3 book to compile it in the right folder. So you need to open a new terminal and do the following:
     - `cd ~/OpenDSA-DevStack`
