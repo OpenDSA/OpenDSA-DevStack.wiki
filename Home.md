@@ -21,5 +21,5 @@ Since we don't have the book compilation step automated yet, you should compile 
 I've updated the `Makefile` for CS3 book to compile it in the right folder. So you need to open a new terminal and do the following:
     - `cd ~/OpenDSA-DevStack`
     - `vagrant ssh`
-    - `cd /vagrant/OpenDSA-DevStack/OpenDSA`
+    - `cd /vagrant/OpenDSA`
     - `make CS3`
