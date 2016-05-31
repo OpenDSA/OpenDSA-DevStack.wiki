@@ -22,4 +22,6 @@ I've updated the `Makefile` for CS3 book to compile it in the right folder. So y
     - `cd ~/OpenDSA-DevStack`
     - `vagrant ssh`
     - `cd /vagrant/OpenDSA`
+    - `make pull`
     - `make CS3`
+13. Once the compilation step is done, go to Canvas and open course modules you should find the book pushed and published.
