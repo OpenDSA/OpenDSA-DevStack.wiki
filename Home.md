@@ -2,9 +2,9 @@ Generate canvas course using OpenDSA-LTI web interface.
 ============================================
 
 
-1. If you don't have OpenDSA-DevStack installed, follow the instructions [here](https://github.com/OpenDSA/OpenDSA-DevStack/blob/master/README.md) for setup. If you already have it installed, follow the instructions [here](https://github.com/OpenDSA/OpenDSA-DevStack/blob/master/README.md#keep-opendsa-lti-up-to-date) to get it up to date
-2. Login to the application with admin account 
-3- Click "Upload Books" in the navigation area, then select this book configuration and hit "Submit File"
+1. If you don't have OpenDSA-DevStack installed, follow the instructions [here](https://github.com/OpenDSA/OpenDSA-DevStack/blob/master/README.md) for setup. If you already have it installed, follow the instructions [here](https://github.com/OpenDSA/OpenDSA-DevStack/blob/master/README.md#keep-opendsa-lti-up-to-date) to get it up to date.
+2. Login to the application with admin account (admin@codeworkout.org, pass: adminadmin).
+3. Click `Upload Books` in the navigation bar, then select [test_CS3.json](https://github.com/OpenDSA/OpenDSA-LTI/blob/RailsConfigIntg/test_CS3.json) file under OpenDSA-LTI folder and hit `Submit File`.
 4- Go to hhtps://www.canvas.instructure.com and create a course and give it "OpenDSA-LTI" name. Copy the course ID from the URL, you will use it later.
 5-  Go to admin area and link the course offering to canvas instance 
 6- Add canvas course ID and code as shown below
