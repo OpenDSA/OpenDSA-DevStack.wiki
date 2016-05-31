@@ -20,6 +20,5 @@ Generate Canvas course using OpenDSA-LTI web interface.
 13. At this point the book is generated in Canvas and linked to a compiled book on the server file system.
 Since we don't have the book compilation step automated yet, you should compile the book manually.
 I've updated the `Makefile` for CS3 book to compile it in the right folder. So you need to do the following:
-
-`cs /vagrant/OpenDSA-DevStack/OpenDSA`
-`make CS3`
+    - `cs /vagrant/OpenDSA-DevStack/OpenDSA`
+    - `make CS3`
