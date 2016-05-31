@@ -2,8 +2,8 @@ Generate canvas course using OpenDSA-LTI web interface.
 ============================================
 
 
-1- If you don't have OpenDSA-DevStack installed, follow the instructions here for setup. If you already have it installed follow the instructions here to get it up to date
-2- Login to the application with admin account 
+1. If you don't have OpenDSA-DevStack installed, follow the instructions [here](https://github.com/OpenDSA/OpenDSA-DevStack/blob/master/README.md) for setup. If you already have it installed, follow the instructions [here](https://github.com/OpenDSA/OpenDSA-DevStack/blob/master/README.md#keep-opendsa-lti-up-to-date) to get it up to date
+2. Login to the application with admin account 
 3- Click "Upload Books" in the navigation area, then select this book configuration and hit "Submit File"
 4- Go to hhtps://www.canvas.instructure.com and create a course and give it "OpenDSA-LTI" name. Copy the course ID from the URL, you will use it later.
 5-  Go to admin area and link the course offering to canvas instance 
