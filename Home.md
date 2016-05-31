@@ -11,7 +11,7 @@ Generate Canvas course using OpenDSA-LTI web interface.
 4. Login to the application with admin account (admin@codeworkout.org, pass: adminadmin).
 5. Click `Upload Books` in the navigation bar, then select [test_CS3.json](https://github.com/OpenDSA/OpenDSA-LTI/blob/RailsConfigIntg/test_CS3.json) file under OpenDSA-LTI folder and hit `Submit File`.
 6. Go to https://canvas.instructure.com/ and create a course and give it `OpenDSA-LTI` name. Copy the course ID from the URL, you will use it later.
-7. Go to admin area, select `Course Offerings` under `University-oriented` menu. There are six course offerings in three semesters, Spring-20016 (1/1-5/31), Summer-I (6/1-7/15), and Summer-II (7/16-8/15). Select the correct course offering based on your current time and link it to Canvas instance. Also modify `LMS COURSE CODE` to be `OpenDSA-LTI` and `LMS COURSE NUM` to the course ID you copied in point #6.
+7. Go to admin area, select `Course Offerings` under `University-oriented` menu. There are six course offerings in three semesters, Spring-2016 (1/1-5/31), Summer-I (6/1-7/15), and Summer-II (7/16-8/15). Select the correct course offering based on your current time and link it to Canvas instance. Also modify `LMS COURSE CODE` to be `OpenDSA-LTI` and `LMS COURSE NUM` to the course ID you copied in point #6.
 8. Add Canvas course ID and code as shown below.
 9. Under `ODSA Books` menu select `Inst Book` to link the book you have just uploaded to the course offering.
 10. Under `LMS config` menu go to `Lms Access` to give instructor `Ima Teacher` access to the Canvas instance.
